@@ -38,6 +38,7 @@ Run the `pack.sh` script
 | 🇮🇹 Italian    | [Fail-gh](https://github.com/Fail-gh)         |
 | 🇧🇬 Bulgarian  | [iliqiliev](https://github.com/iliqiliev)     |
 | 🇧🇷 Portuguese | [CarvDev](https://github.com/CarvDev)         |
+| 🇺🇦 Ukrainian  | [Dymko](https://github.com/Dymkom)            |
 
 From the root project directory, run the following command to generate a `.pot` file for translators to use. You can edit this file with POEditor or any other translation software.
 
